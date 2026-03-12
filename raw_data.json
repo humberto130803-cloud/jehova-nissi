@@ -1,0 +1,35 @@
+{
+  "google": {
+    "name": "Escuela Y Guarderia Jehova Nissi",
+    "category": "Guardería",
+    "address": "Pedregal, Balmoral, Calle 1, pasando el Lava Auto, Calle 1",
+    "phone": "6053-6449",
+    "website": "",
+    "hours": {
+      "info": "jueves, De 6 a.m. a 6 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Nancy Pérez\nLocal Guide · 2 opiniones · 5 fotos",
+        "stars": "5",
+        "text": "Local Guide · 2 opiniones · 5 fotos"
+      },
+      {
+        "name": "Nancy Pérez\nLocal Guide · 2 opiniones · 5 fotos",
+        "stars": "5",
+        "text": "Local Guide · 2 opiniones · 5 fotos"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets_w1\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-12T04:03:48.844584"
+}
